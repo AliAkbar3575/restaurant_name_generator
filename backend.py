@@ -1,11 +1,19 @@
 from langchain_groq import ChatGroq
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-from os import getenv
+
+import os
+from dotenv import load_dotenv
+
+
+load_dotenv()
+api_key = os.getenv("GROQ_API_KEY")
 
 def initiate_llm():
     llm = ChatGroq(
         model="llama-3.3-70b-versatile",  # Very capable model
+        api_key=api_key,
+        temperature=0.7,  # Adjust for creativity
     )
     return llm
 
