@@ -1,0 +1,7 @@
+langchain_groq
+langchain_core
+langchain_output_parsers
+langchain_prompts
+langchain_ollama
+langchain_openai
+langchain_chat_models
